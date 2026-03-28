@@ -2,7 +2,6 @@ import java.util.Scanner;
 
 public class SimpleInterest {
 
-    // Method to calculate SI
     public static double calculateSI(double p, double r, double t) {
         return (p * r * t) / 100;
     }
